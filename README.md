@@ -56,7 +56,7 @@ Developed as part of the IBM Data Science Professional Certificate.
 - Nanotechnology Engineering — Universidad de Guadalajara
 - GPA: 93.94/100
 - IBM Data Science Professional Certificate
-- EF SET English Certificate — C2 Proficient
+- EF SET English Certificate — B2 
 
 ##  Career Objectives
 
